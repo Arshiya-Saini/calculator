@@ -1,0 +1,233 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS PRACTICE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <h2 class="logo">CSS PRACTICE</h2>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">About</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>learn css</h1>
+            <p>LEARN</p>
+            <button id="button">
+                CLICK ME
+            </button>
+        </div>
+
+        <div class="hero-box">LEARNING CSS and Web Development.</div>
+    </section>
+
+    <section class="cards">
+        <div class="card card-one">
+            <h3>CARD ONE</h3>
+            <p>OPACITY</p>
+        
+        </div>
+
+        <div class="card card-two">
+            <h3>CARD TWO</h3>
+            <p>ABC</p>
+        </div>
+
+        <div class="card card-three">
+            <h3>CARD THREE</h3>
+            <P>HELLO</P>
+        </div>
+    </section>
+
+    <section class="flex-section">
+        <h2>Flexbox</h2>
+        <div class="flex-container">
+            <div class="flex-item">1</div>
+            <div class="flex-item">2</div>
+            <div class="flex-item">3</div>
+            <div class="flex-item">4</div>
+        </div>
+    </section>
+
+    <section class="overflow-section">
+        <h2>overflow</h2>
+        <div class="overflow-box">
+            TEXT
+        </div>
+    </section>
+
+    <section class="z-section">
+        <h2>Z-INDEX</h2>
+        <div class="z-container">
+            <div class="box red-box">1</div>
+            <div class="box blue-box">2</div>
+            <div class="box green-box">3</div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html> -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>JavaScript Calculator</title>
+</head>
+
+<body class="min-h-screen bg-gray-900 flex items-center justify-center">
+
+    <div class="bg-gray-800 p-5 rounded-2xl shadow-2xl w-80">
+
+        <!-- Calculator Display -->
+        <div
+            id="display"
+            class="bg-gray-900 text-white text-right text-4xl font-semibold p-5 rounded-xl mb-4 min-h-20 flex items-center justify-end overflow-hidden">
+            0
+        </div>
+
+        <!-- Calculator Buttons -->
+        <div class="grid grid-cols-4 gap-3">
+
+            <button
+                id="clear"
+                class="bg-red-500 hover:bg-red-600 text-white text-xl font-semibold py-4 rounded-xl">
+                AC
+            </button>
+
+            <button
+                id="delete"
+                class="bg-gray-600 hover:bg-gray-500 text-white text-xl font-semibold py-4 rounded-xl">
+                ⌫
+            </button>
+
+            <button
+                id="percent"
+                class="bg-gray-600 hover:bg-gray-500 text-white text-xl font-semibold py-4 rounded-xl">
+                %
+            </button>
+
+            <button
+                class="operator bg-orange-500 hover:bg-orange-600 text-white text-xl font-semibold py-4 rounded-xl"
+                 data-operator="/"> 
+                ÷
+            </button>
+
+
+            <button
+                class="number bg-gray-700 hover:bg-gray-600 text-white text-xl font-semibold py-4 rounded-xl"
+                data-number="7">
+                7
+            </button>
+
+            <button
+                class="number bg-gray-700 hover:bg-gray-600 text-white text-xl font-semibold py-4 rounded-xl"
+                data-number="8">
+                8
+            </button>
+
+            <button
+                class="number bg-gray-700 hover:bg-gray-600 text-white text-xl font-semibold py-4 rounded-xl"
+                data-number="9">
+                9
+            </button>
+
+            <button
+                class="operator bg-orange-500 hover:bg-orange-600 text-white text-xl font-semibold py-4 rounded-xl"
+                data-operator="*">
+                ×
+            </button>
+
+
+            <button
+                class="number bg-gray-700 hover:bg-gray-600 text-white text-xl font-semibold py-4 rounded-xl"
+                data-number="4">
+                4
+            </button>
+
+            <button
+                class="number bg-gray-700 hover:bg-gray-600 text-white text-xl font-semibold py-4 rounded-xl"
+                data-number="5">
+                5
+            </button>
+
+            <button
+                class="number bg-gray-700 hover:bg-gray-600 text-white text-xl font-semibold py-4 rounded-xl"
+                data-number="6">
+                6
+            </button>
+
+            <button
+                class="operator bg-orange-500 hover:bg-orange-600 text-white text-xl font-semibold py-4 rounded-xl"
+                data-operator="-">
+                −
+            </button>
+
+
+            <button
+                class="number bg-gray-700 hover:bg-gray-600 text-white text-xl font-semibold py-4 rounded-xl"
+                data-number="1">
+                1
+            </button>
+
+            <button
+                class="number bg-gray-700 hover:bg-gray-600 text-white text-xl font-semibold py-4 rounded-xl"
+                data-number="2">
+                2
+            </button>
+
+            <button
+                class="number bg-gray-700 hover:bg-gray-600 text-white text-xl font-semibold py-4 rounded-xl"
+                data-number="3">
+                3
+            </button>
+
+            <button
+                class="operator bg-orange-500 hover:bg-orange-600 text-white text-xl font-semibold py-4 rounded-xl"
+                data-operator="+">
+                +
+            </button>
+
+
+            <button
+                class="number col-span-2 bg-gray-700 hover:bg-gray-600 text-white text-xl font-semibold py-4 rounded-xl"
+                data-number="0">
+                0
+            </button>
+
+            <button
+                id="decimal"
+                class="bg-gray-700 hover:bg-gray-600 text-white text-xl font-semibold py-4 rounded-xl">
+                .
+            </button>
+
+            <button
+                id="equals"
+                class="bg-green-500 hover:bg-green-600 text-white text-xl font-semibold py-4 rounded-xl">
+                =
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
